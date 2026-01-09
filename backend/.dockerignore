@@ -1,0 +1,14 @@
+# Django/Python
+*.pyc
+__pycache__/
+*.log
+db.sqlite3
+.env
+venv/
+*.egg-info/
+dist/
+build/
+
+# Media and static files
+/media
+/static
